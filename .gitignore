@@ -19,3 +19,6 @@ results/pilot/*.log
 
 # per-mixer partial files, merged into results/recall.json
 results/recall_part_*.json
+
+# Build notes, kept local
+/docs/PROMPTS.md

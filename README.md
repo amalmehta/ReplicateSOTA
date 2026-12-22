@@ -57,4 +57,3 @@ Source: [`results/recall.json`](results/recall.json). Reproduce: `python -m expe
 - [How to set up and run](docs/INSTRUCTIONS.md)
 - [System design](docs/SYSTEM-DESIGN.md)
 - [What's where](docs/FILE-STRUCTURE.md)
-- [Prompt log](docs/PROMPTS.md)
